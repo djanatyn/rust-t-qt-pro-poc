@@ -1,6 +1,10 @@
 i got a couple [$12 Lilygo T-QT Pro ESP32](https://lilygo.cc/products/t-qt-pro?variant=42568397324469) devices recently, and i brought rust over!
 
-<img src="tqt_howdy.webp" alt="photo of 'howdy from rust!' text on a tiny 128x128 screen" />
+<p align="center">
+  <img src="./tqt_howdy.webp" alt="photo of 'howdy from rust!' text on a tiny 128x128 screen" />
+</p>
+
+---
 
 ```rust
 #[unsafe(no_mangle)]
